@@ -43,8 +43,8 @@ You need **Python 3.11 to 3.13** and **Node.js 20 or newer** (the project pins 2
 
 ```bash
 # 1. get the code
-git clone <YOUR-REPO-URL>
-cd <repo-folder>
+git clone https://github.com/manashanu5-code/load-board-configurator
+cd load-board-configurator
 
 # 2. Python side (API)
 python -m venv .venv
@@ -138,4 +138,4 @@ requirements.txt exact Python versions
 
 ## Author
 
-<your name> - <your college / email>
+K Manasa | Verilumen labs pvt ltd
